@@ -1,0 +1,36 @@
+.content {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fff0f5;
+}
+
+.content img {
+  margin-top: 20px;
+  border-radius: 15px;
+  width: 60%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.content button {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #ff6b81;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.content button:hover {
+  background: #e63946;
+}
+
+/* ✅ Responsive */
+@media (max-width: 600px) {
+  .content img {
+    width: 90%;
+  }
+}
